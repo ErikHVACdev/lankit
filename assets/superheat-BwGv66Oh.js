@@ -1,0 +1,1 @@
+import{n}from"./shell-Bg9w6IhM.js";function i(r,u,t,e){if(!Number.isFinite(e))throw new RangeError("Temperatura de tubería no válida");if(u==="superheat"){const o=n(r,t,"dew");return{tSat:o,delta:e-o}}const a=n(r,t,"bubble");return{tSat:a,delta:a-e}}export{i as s};
